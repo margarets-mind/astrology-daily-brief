@@ -1,0 +1,20 @@
+{
+  "name": "astrology-daily-brief",
+  "version": "1.0.0",
+  "description": "Personalized daily astrology transit brief with SMS delivery",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js"
+  },
+  "keywords": ["astrology", "transits", "sms", "personalized"],
+  "author": "Margaret",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.98.0",
+    "astronomy-engine": "^2.1.19",
+    "dotenv": "^17.4.2",
+    "googleapis": "^172.0.0",
+    "twilio": "^6.0.2"
+  }
+}

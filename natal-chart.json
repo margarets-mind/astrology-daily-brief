@@ -1,0 +1,21 @@
+{
+  "name": "Margaret",
+  "birthDate": "1997-01-15T13:00:00",
+  "timezone": "America/Toronto",
+  "latitude": 42.3149,
+  "longitude": -83.0364,
+  "planets": {
+    "Sun": { "sign": "Capricorn", "degree": 24.5, "house": 10 },
+    "Moon": { "sign": "Aries", "degree": 15.2, "house": 1 },
+    "Mercury": { "sign": "Capricorn", "degree": 18.3, "house": 10 },
+    "Venus": { "sign": "Aquarius", "degree": 5.7, "house": 11 },
+    "Mars": { "sign": "Libra", "degree": 22.1, "house": 7 },
+    "Jupiter": { "sign": "Aquarius", "degree": 28.4, "house": 11 },
+    "Saturn": { "sign": "Aries", "degree": 2.8, "house": 1 },
+    "Uranus": { "sign": "Aquarius", "degree": 5.9, "house": 11 },
+    "Neptune": { "sign": "Capricorn", "degree": 27.3, "house": 10 },
+    "Pluto": { "sign": "Sagittarius", "degree": 4.2, "house": 9 }
+  },
+  "rising": { "sign": "Taurus", "degree": 12.0 },
+  "mc": { "sign": "Capricorn", "degree": 28.0 }
+}
